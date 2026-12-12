@@ -1,0 +1,14 @@
+rule,severity,source_file,line_no,member,column,value,message
+HEADER_LAYOUT_DRIFT,WARN,members_20240115.txt,1,,,,header differs from the agreed layout: missing=['post_code'] unexpected=[]
+COUNTRY_NONSTANDARD,WARN,members_20240115.txt,4,Mateo,country,PHIL,country 'PHIL' normalised to PHL
+COUNTRY_NONSTANDARD,WARN,members_20240115.txt,6,Jacob,country,AU,country 'AU' normalised to AUS
+DATE_LEADING_ZERO_LOST,WARN,USA.csv,2,Sam,enrollment_date,6152022,enrollment_date '6152022' has 7 digits: the leading zero was dropped upstream (date stored as a number); padded to 8
+DATE_LEADING_ZERO_LOST,WARN,USA.csv,2,Sam,last_flight_date,8202022,last_flight_date '8202022' has 7 digits: the leading zero was dropped upstream (date stored as a number); padded to 8
+DATE_LEADING_ZERO_LOST,WARN,USA.csv,3,John,enrollment_date,1052022,enrollment_date '1052022' has 7 digits: the leading zero was dropped upstream (date stored as a number); padded to 8
+DATE_LEADING_ZERO_LOST,WARN,USA.csv,3,John,last_flight_date,1152022,last_flight_date '1152022' has 7 digits: the leading zero was dropped upstream (date stored as a number); padded to 8
+DATE_INVALID,ERROR,AUS.xlsx,3,Jonnathan,enrollment_date,2021-13-13,enrollment_date '2021-13-13' is not a valid YYYY-MM-DD date
+MEMBER_ID_REUSED_ACROSS_SOURCES,WARN,,,1,member_id,1,"member_id 1 belongs to 3 different members (['MIKE', 'SAM', 'VIKAS']) across sources; do not join on member_id alone"
+MEMBER_ID_REUSED_ACROSS_SOURCES,WARN,,,2,member_id,2,"member_id 2 belongs to 3 different members (['JOHN', 'JONNATHAN', 'RAHUL']) across sources; do not join on member_id alone"
+MEMBER_ID_REUSED_ACROSS_SOURCES,WARN,,,3,member_id,3,"member_id 3 belongs to 3 different members (['CRISTINA', 'MIKE', 'SAMEER']) across sources; do not join on member_id alone"
+MEMBER_IN_MULTIPLE_COUNTRIES,INFO,,,MIKE,country,"AUS,USA","member 'MIKE' has records in ['AUS', 'USA']; latest record wins"
+DOB_PLACEHOLDER_SUSPECTED,WARN,members_20240115.txt,,,dob,03051985,5/5 rows share DOB '03051985'; looks like a default/test value

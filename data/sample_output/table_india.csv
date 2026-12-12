@@ -1,0 +1,5 @@
+member_key,member_name,member_id,enrollment_date,last_flight_date,tier_code,agent_name,state,country_code,post_code,dob,is_active,customer_type,age,stale_member,source_system,source_file,batch_date
+RAVI,Ravi,223458,2010-10-12,2012-10-13,SLV,Sam,TN,IND,,1985-05-03,A,,38,TRUE,FLAT,members_20240115.txt,2024-01-15
+VIKAS,Vikas,1,2022-01-01,2022-06-15,SLV,,,IND,,1998-12-01,,I,25,TRUE,IND,IND.csv,2024-01-15
+RAHUL,Rahul,2,2022-03-05,2022-03-10,GLD,,,IND,,1982-08-13,,C,41,TRUE,IND,IND.csv,2024-01-15
+SAMEER,Sameer,3,2022-02-20,2022-02-25,GLD,,,IND,,1952-08-13,,I,71,TRUE,IND,IND.csv,2024-01-15

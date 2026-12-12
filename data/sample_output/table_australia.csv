@@ -1,0 +1,4 @@
+member_key,member_name,member_id,enrollment_date,last_flight_date,tier_code,agent_name,state,country_code,post_code,dob,is_active,customer_type,age,stale_member,source_system,source_file,batch_date
+JACOB,Jacob,2256,2010-10-12,2012-10-13,SLV,Sam,VIC,AUS,,1985-05-03,A,,38,TRUE,FLAT,members_20240115.txt,2024-01-15
+MIKE,Mike,1,2022-05-11,2022-08-01,PLT,,,AUS,,,,,,TRUE,AUS,AUS.xlsx,2024-01-15
+CRISTINA,Cristina,3,2022-03-12,2022-03-20,SLV,,,AUS,,1998-03-12,,,25,TRUE,AUS,AUS.xlsx,2024-01-15
